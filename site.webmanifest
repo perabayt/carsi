@@ -1,0 +1,24 @@
+{
+  "name": "ÇARŞI · Belediye şirketleri için e-ticaret",
+  "short_name": "Çarşı",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#230a17",
+  "theme_color": "#a8336e",
+  "icons": [
+    {
+      "src": "simge-kutu-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
